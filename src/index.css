@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #0f1014;
+    color: #f3f4f6;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Universal White Mood Overrides */
+.light body {
+  background-color: #f9fafb !important;
+  color: #111827 !important;
+}
+
+.light .bg-\[\#14151a\] {
+  background-color: #ffffff !important;
+  color: #111827 !important;
+}
+
+.light .bg-\[\#0f1014\] {
+  background-color: #f9fafb !important;
+  color: #111827 !important;
+}
+
+.light .bg-gray-950 {
+  background-color: #ffffff !important;
+  color: #111827 !important;
+}
+
+.light .bg-black {
+  background-color: #f3f4f6 !important;
+}
+
+/* Form selects, text inputs, etc */
+.light input,
+.light select,
+.light textarea {
+  background-color: #ffffff !important;
+  border-color: #d1d5db !important;
+  color: #111827 !important;
+}
+
+.light input::placeholder {
+  color: #9ca3af !important;
+}
+
+/* Active notices area etc */
+.light .bg-red-950\/40 {
+  background-color: #fef2f2 !important;
+  border-color: #fca5a5 !important;
+  color: #b91c1c !important;
+}
+
+.light .bg-green-950\/40 {
+  background-color: #f0fdf4 !important;
+  border-color: #86efac !important;
+  color: #15803d !important;
+}
+
+.light .bg-gray-900\/40 {
+  background-color: #f3f4f6 !important;
+}
+
+.light .bg-gray-900 {
+  background-color: #e5e7eb !important;
+  color: #374151 !important;
+}
+
+.light .bg-gray-900\/10 {
+  background-color: rgba(229, 9, 20, 0.08) !important;
+}
+
+/* Borders */
+.light .border-gray-800,
+.light .border-gray-850,
+.light .border-gray-800\/60,
+.light .border-gray-850\/80,
+.light .border-gray-805,
+.light .border-gray-855 {
+  border-color: #e5e7eb !important;
+}
+
+/* Tables and rows */
+.light .divide-gray-800 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #e5e7eb !important;
+}
+
+.light .hover\:bg-gray-900\/20:hover {
+  background-color: #f3f4f6 !important;
+}
+
+.light .hover\:bg-gray-950\/20:hover {
+  background-color: #f3f4f6 !important;
+}
+
+/* Texts translation */
+.light .text-white {
+  color: #111827 !important;
+}
+
+.light .text-gray-300 {
+  color: #1f2937 !important;
+}
+
+.light .text-gray-400 {
+  color: #4b5563 !important;
+}
+
+.light .text-gray-500 {
+  color: #6b7280 !important;
+}
+
+.light .text-gray-550 {
+  color: #4b5563 !important;
+}
+
+/* Custom Scrollbar for elegant Netflix look */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #111319;
+}
+.light ::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2e3a;
+  border-radius: 4px;
+}
+.light ::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #e50914;
+}
+.light ::-webkit-scrollbar-thumb:hover {
+  background: #e50914;
+}
